@@ -1,201 +1,105 @@
-# README
-<!-- <p align="center">
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/itgoyo/count.svg" />
-</p> -->
+<div align="center">
+  <img src="assets/hero.svg" alt="BeginnerA — Ideas into working systems" width="100%">
+</div>
+
+<p align="center">
+  <strong>Full-stack developer</strong> · Kunming, China<br>
+  把业务问题拆成界面、服务与部署链路，做成真正可运行的系统。
+</p>
+
+<p align="center">
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#toolbox">Toolbox</a> ·
+  <a href="#activity">Activity</a> ·
+  <a href="#writing">Writing</a>
+</p>
+
+<div align="center">
+  <img src="assets/metrics.svg" alt="公开仓库快照：10 个公开仓库、3 个精选项目、精选仓库合计 3 个星标、4 个技术方向" width="100%">
+</div>
+
+## Selected work
+
+<table border="0" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="58%" valign="top">
+      <a href="https://github.com/BeginnerA/pixel-2d">
+        <img src="assets/pixel-2d.svg" alt="Pixel-2D 在线 2D 编辑器界面预览" width="100%">
+      </a>
+    </td>
+    <td width="42%" valign="top">
+      <p><strong>PIXEL-2D</strong><br><em>在线 2D 流程图与拓扑编辑器</em></p>
+      <p>基于 Vue 3、TypeScript 与 Meta2D，把节点、连线、缩放和撤销整理成可复用的编辑器体验，适合流程图、拓扑图与可视化搭建。</p>
+      <p><strong>Stack</strong><br>Vue 3 · TypeScript · Meta2D</p>
+      <p>
+        <a href="https://github.com/BeginnerA/pixel-2d">Repository</a> ·
+        <a href="https://beginnera.github.io/pixel-2d/#/">Live demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table border="0" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BeginnerA/agencys-deploy">
+        <img src="assets/agencys-deploy.svg" alt="agencys-deploy 多环境发布流水线预览" width="100%">
+      </a>
+      <p><strong>AGENCYS-DEPLOY</strong><br><em>多环境自动发布与回滚</em></p>
+      <p>用 Python、Docker、SSH 与 Nacos 串起构建、打包、发布和健康检查，让重复的上线动作变成可追踪的流水线。</p>
+      <p><strong>Stack</strong><br>Python · Docker · SSH · Nacos</p>
+      <p><a href="https://github.com/BeginnerA/agencys-deploy">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BeginnerA/agencys-content-studio">
+        <img src="assets/agencys-content-studio.svg" alt="agencys-content-studio 内容创作工作台预览" width="100%">
+      </a>
+      <p><strong>AGENCYS-CONTENT-STUDIO</strong><br><em>本地优先的 AI 内容创作工作室</em></p>
+      <p>用 19 个模板串起选题、脚本、分镜、生成与发布，统一管理角色和素材，并适配云端与本地多模态供应商。</p>
+      <p><strong>Stack</strong><br>Vue 3 · TypeScript · Hono · SQLite</p>
+      <p><a href="https://github.com/BeginnerA/agencys-content-studio">Repository</a></p>
+    </td>
+  </tr>
+</table>
+
+## Toolbox
+
+<table border="0" cellpadding="10" cellspacing="0">
+  <tr>
+    <th align="left">Frontend</th>
+    <th align="left">Backend</th>
+    <th align="left">Infra</th>
+    <th align="left">Data</th>
+  </tr>
+  <tr>
+    <td valign="top">Vue 3<br>TypeScript<br>Meta2D<br>HTML / CSS</td>
+    <td valign="top">Java<br>Python<br>REST APIs<br>MQTT</td>
+    <td valign="top">Docker<br>SSH<br>Nacos<br>CI / CD</td>
+    <td valign="top">MySQL<br>Redis<br>SQLite<br>Data modeling</td>
+  </tr>
+</table>
+
+## Activity
+
+<div align="center">
+  <img src="assets/activity.svg" alt="GitHub 公开贡献快照：过去一年 741 次贡献、65 个活跃日、4 个高强度日" width="100%">
+</div>
+
+<p align="center"><sub>数据来自 GitHub 公开贡献日历 · Snapshot 2026-11-28</sub></p>
+
+## Writing
 
 <p>
-  <a href="https://count.getloli.com/"><img src="https://count.getloli.com/get/@:Beginner"></a>
-  <img src="https://weather-icon.journeyad.repl.co/@kunming?v=1" align="right">
+  <a href="https://blog.csdn.net/qq_39035773"><strong>CSDN 技术博客</strong></a><br>
+  记录 Java、后端架构与工程实践，把项目里遇到的问题写成可复用的经验。
 </p>
 
-<h1 align="center">
-	Hi 👋, I'm Beginner
-</h1>
-<h3 align="center">
-	A passionate fullstack developer from China
-</h3>
+## Connect
 
-# 👋 关于我 👋
-
-<!--
-**binggg/binggg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-- 😄 自我评价：关注我 悄悄开发更多BUG，然后惊艳所有人！
-- 💬 关于学习：我喜欢记录和分享学习的过程，博客地址：https://blog.csdn.net/qq_39035773
-- 👯 关于未来：只有不断的提升自己，才能在早日实现财富自由的路上越走越顺。努力不一定成功，但成功一定需要努力，不要扯什么运气，努力它不香吗,🤔
-
-<h3 align="left">
-	Languages and Tools:
-</h3>
-<p align="left">
-	<a href="https://www.w3schools.com/css/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-		alt="css3" width="40" height="40" />
-	</a>
-	<a href="https://www.docker.com/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
-		alt="docker" width="40" height="40" />
-	</a>
-	<a href="https://expressjs.com" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg"
-		alt="express" width="40" height="40" />
-	</a>
-	<a href="https://git-scm.com/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-		alt="git" width="40" height="40" />
-	</a>
-	<a href="https://graphql.org" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg"
-		alt="graphql" width="40" height="40" />
-	</a>
-	<a href="https://hadoop.apache.org/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg"
-		alt="hadoop" width="40" height="40" />
-	</a>
-	<a href="https://hive.apache.org/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg"
-		alt="hive" width="40" height="40" />
-	</a>
-	<a href="https://www.w3.org/html/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-		alt="html5" width="40" height="40" />
-	</a>
-	<a href="https://www.java.com" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-		alt="java" width="40" height="40" />
-	</a>
-	<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-		alt="javascript" width="40" height="40" />
-	</a>
-	<a href="https://kafka.apache.org/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg"
-		alt="kafka" width="40" height="40" />
-	</a>
-	<a href="https://kotlinlang.org" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg"
-		alt="kotlin" width="40" height="40" />
-	</a>
-	<a href="https://kubernetes.io" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg"
-		alt="kubernetes" width="40" height="40" />
-	</a>
-	<a href="https://www.linux.org/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"
-		alt="linux" width="40" height="40" />
-	</a>
-	<a href="https://www.mongodb.com/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-		alt="mongodb" width="40" height="40" />
-	</a>
-	<a href="https://www.mysql.com/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-		alt="mysql" width="40" height="40" />
-	</a>
-	<a href="https://www.nginx.com" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg"
-		alt="nginx" width="40" height="40" />
-	</a>
-	<a href="https://nodejs.org" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-		alt="nodejs" width="40" height="40" />
-	</a>
-	<a href="https://openresty.org/" target="_blank">
-		<img src="https://openresty.org/images/logo.png" alt="openresty" width="40"
-		height="40" />
-	</a>
-	<a href="https://www.oracle.com/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg"
-		alt="oracle" width="40" height="40" />
-	</a>
-	<a href="https://www.postgresql.org" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg"
-		alt="postgresql" width="40" height="40" />
-	</a>
-	<a href="https://www.python.org" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-		alt="python" width="40" height="40" />
-	</a>
-	<a href="https://www.rabbitmq.com" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg"
-		alt="rabbitMQ" width="40" height="40" />
-	</a>
-	<a href="https://reactjs.org/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-		alt="react" width="40" height="40" />
-	</a>
-	<a href="https://redis.io" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg"
-		alt="redis" width="40" height="40" />
-	</a>
-	<a href="https://lucene.apache.org/solr/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/apache_solr/apache_solr-icon.svg"
-		alt="solr" width="40" height="40" />
-	</a>
-	<a href="https://spring.io/" target="_blank">
-		<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg"
-		alt="spring" width="40" height="40" />
-	</a>
-	<a href="https://vuejs.org/" target="_blank">
-		<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg"
-		alt="vuejs" width="40" height="40" />
-	</a>
+<p align="center">
+  <a href="https://github.com/BeginnerA">GitHub</a> ·
+  <a href="https://blog.csdn.net/qq_39035773">CSDN</a> ·
+  <a href="https://beginnera.github.io/pixel-2d/#/">Pixel-2D demo</a>
 </p>
 
-
-<img align="" src="https://github-readme-stats.vercel.app/api?username=BeginnerA&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn" /><img align="" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BeginnerA&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn" />
-
-
-### 🎧 Spotify Playing
-
-[<img src="https://now-playing-codestackr.vercel.app/api/spotify-playing" alt="itgoyo Spotify Playing" width="350" />](https://open.spotify.com/user/jqswc8dscxak8txssb9lknyeb)
-
-[![spotify-github-profile](https://spotify-github-profile.vercel.app/api/view?uid=jqswc8dscxak8txssb9lknyeb&cover_image=true)](https://open.spotify.com/user/jqswc8dscxak8txssb9lknyeb)
-
-
-### :dart: Weekly Fuck The Code
-
-<!--START_SECTION:waka-->
-```text
-Java         6 hrs 50 mins   ███████████████▓░░░░░░░░░   62.97 % 
-SQL          3 hrs 24 mins   ████████░░░░░░░░░░░░░░░░░   31.43 % 
-JS           29 mins         ████░░░░░░░░░░░░░░░░░░░░░   09.59 % 
-Vue          5 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-```
-<!--END_SECTION:waka-->
-
-### :sparkles: My Followers
-
-<!--START_SECTION:top-followers-->
-
-<!--END_SECTION:top-followers-->
-
-| :pencil2: | :video_game: | :book: |:clapper:  |
-| --- | --- | --- | --- |
-| [Blogs](https://blog.csdn.net/qq_39035773) |[Games](https://www.beatstage.com/)  | [Books](https://www.bookstack.cn/) | [Movies](https://tubitv.com/home) |
-
-
-### :zap: Recent Activity
-
-<!--START_SECTION:activity-->
-
-<!--END_SECTION:activity-->
-
-### 📺 Latest YouTube Videos
-<!-- YOUTUBE:START -->
-
-<!-- YOUTUBE:END -->
-
+<p align="center"><sub>Ideas into working systems.</sub></p>

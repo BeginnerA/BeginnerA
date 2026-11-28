@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <title>公开开发活动快照</title>
+  <desc>截至 2026 年 11 月 28 日，过去一年有 741 次公开贡献、65 个活跃日和 4 个高强度日；柱形按周显示活跃天数。</desc>
+  <rect width="1200" height="280" rx="18" fill="#0D1117" stroke="#21262D"/>
+  <text x="32" y="40" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="2">PUBLIC ACTIVITY / LAST YEAR</text>
+  <text x="32" y="128" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">741</text>
+  <text x="34" y="158" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1">CONTRIBUTIONS</text>
+  <path d="M32 184H352" stroke="#21262D"/>
+  <text x="32" y="216" fill="#3FB950" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700">65</text>
+  <text x="76" y="216" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1">ACTIVE DAYS</text>
+  <text x="220" y="216" fill="#79C0FF" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700">04</text>
+  <text x="258" y="216" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1">HIGH-INTENSITY DAYS</text>
+  <text x="404" y="40" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="2">WEEKLY ACTIVE DAYS / 53 WEEKS</text>
+  <path d="M404 72H1164M404 118H1164M404 164H1164M404 210H1164" stroke="#161B22"/>
+  <rect x="404.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="418.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="432.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="447.2" y="151.7" width="9.6" height="58.3" rx="2" fill="#0E4429"/>
+  <rect x="461.6" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="476.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="490.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="504.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="519.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="533.6" y="190.6" width="9.6" height="19.4" rx="2" fill="#0E4429"/>
+  <rect x="548.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="562.4" y="171.1" width="9.6" height="38.9" rx="2" fill="#0E4429"/>
+  <rect x="576.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="591.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="605.6" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="620.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="634.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="648.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="663.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="677.6" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="692.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="706.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="720.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="735.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="749.6" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="764.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="778.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="792.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="807.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="821.6" y="190.6" width="9.6" height="19.4" rx="2" fill="#006D32"/>
+  <rect x="836.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="850.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="864.8" y="190.6" width="9.6" height="19.4" rx="2" fill="#0E4429"/>
+  <rect x="879.2" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="893.6" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="908.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="922.4" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="936.8" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="951.2" y="112.9" width="9.6" height="97.1" rx="2" fill="#3FB950"/>
+  <rect x="965.6" y="171.1" width="9.6" height="38.9" rx="2" fill="#006D32"/>
+  <rect x="980.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="994.4" y="93.4" width="9.6" height="116.6" rx="2" fill="#3FB950"/>
+  <rect x="1008.8" y="74.0" width="9.6" height="136.0" rx="2" fill="#0E4429"/>
+  <rect x="1023.2" y="74.0" width="9.6" height="136.0" rx="2" fill="#26A641"/>
+  <rect x="1037.6" y="151.7" width="9.6" height="58.3" rx="2" fill="#26A641"/>
+  <rect x="1052.0" y="151.7" width="9.6" height="58.3" rx="2" fill="#26A641"/>
+  <rect x="1066.4" y="151.7" width="9.6" height="58.3" rx="2" fill="#006D32"/>
+  <rect x="1080.8" y="112.9" width="9.6" height="97.1" rx="2" fill="#006D32"/>
+  <rect x="1095.2" y="74.0" width="9.6" height="136.0" rx="2" fill="#3FB950"/>
+  <rect x="1109.6" y="112.9" width="9.6" height="97.1" rx="2" fill="#3FB950"/>
+  <rect x="1124.0" y="208.0" width="9.6" height="2.0" rx="2" fill="#161B22"/>
+  <rect x="1138.4" y="171.1" width="9.6" height="38.9" rx="2" fill="#0E4429"/>
+  <rect x="1152.8" y="171.1" width="9.6" height="38.9" rx="2" fill="#0E4429"/>
+  <text x="404" y="248" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="10">DEC 25</text>
+  <text x="598" y="248" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="10">MAR 26</text>
+  <text x="792" y="248" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="10">JUN 26</text>
+  <text x="986" y="248" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="10">SEP 26</text>
+  <text x="1164" y="248" fill="#58A6FF" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10">SNAPSHOT / 2026.11.28</text>
+</svg>

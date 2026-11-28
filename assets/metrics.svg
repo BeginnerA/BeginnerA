@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" fill="none">
+  <title>公开仓库数据快照</title>
+  <desc>截至 2026 年 11 月，10 个公开仓库、3 个精选项目、精选仓库合计 3 个星标、4 个技术方向。</desc>
+  <rect width="1200" height="170" rx="18" fill="#0D1117" stroke="#21262D"/>
+  <path d="M300 28V142M600 28V142M900 28V142" stroke="#21262D"/>
+  <text x="150" y="86" fill="#E6EDF3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">10</text>
+  <text x="150" y="120" fill="#8B949E" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2">PUBLIC REPOS</text>
+  <text x="450" y="86" fill="#E6EDF3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">03</text>
+  <text x="450" y="120" fill="#8B949E" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2">FEATURED BUILDS</text>
+  <text x="750" y="86" fill="#E6EDF3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">03</text>
+  <text x="750" y="120" fill="#8B949E" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2">FEATURED REPO STARS</text>
+  <text x="1050" y="86" fill="#E6EDF3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">04</text>
+  <text x="1050" y="120" fill="#8B949E" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2">FOCUS DOMAINS</text>
+  <text x="1168" y="154" fill="#58A6FF" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1">SNAPSHOT / 2026.11</text>
+</svg>

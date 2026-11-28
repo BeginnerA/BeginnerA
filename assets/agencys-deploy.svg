@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" fill="none">
+  <title>agencys-deploy 项目预览</title>
+  <desc>自动化发布流水线，从构建、打包、部署到健康上线，并显示回滚就绪状态。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111927"/>
+      <stop offset="1" stop-color="#0B1320"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#3FB950" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="800" height="420" rx="18" fill="url(#grid)"/>
+  <rect x="34" y="30" width="732" height="360" rx="12" fill="#0D1117" stroke="#26364C"/>
+  <text x="58" y="66" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="13">RELEASE PIPELINE / PRODUCTION</text>
+  <rect x="650" y="48" width="88" height="26" rx="13" fill="#15251D" stroke="#2D6942"/>
+  <text x="669" y="66" fill="#8DDB9B" font-family="Consolas, Menlo, monospace" font-size="11">HEALTHY</text>
+  <path d="M98 188H202M294 188H398M490 188H594M686 188H730" stroke="#3FB950" stroke-width="2"/>
+  <path d="M196 182L202 188L196 194M392 182L398 188L392 194M588 182L594 188L588 194" stroke="#3FB950" stroke-width="2"/>
+  <g>
+    <rect x="70" y="126" width="132" height="124" rx="12" fill="#111927" stroke="#30363D"/>
+    <path d="M104 160L136 144L168 160V192L136 208L104 192Z" stroke="#58A6FF" stroke-width="2"/>
+    <path d="M104 160L136 176L168 160M136 176V208" stroke="#58A6FF" stroke-width="2"/>
+    <text x="103" y="234" fill="#C9D1D9" font-family="Consolas, Menlo, monospace" font-size="12">BUILD</text>
+  </g>
+  <g>
+    <rect x="266" y="126" width="132" height="124" rx="12" fill="#111927" stroke="#30363D"/>
+    <rect x="302" y="150" width="60" height="46" rx="6" stroke="#58A6FF" stroke-width="2"/>
+    <path d="M312 188V202M352 188V202M302 202H362" stroke="#58A6FF" stroke-width="2"/>
+    <text x="300" y="234" fill="#C9D1D9" font-family="Consolas, Menlo, monospace" font-size="12">PACKAGE</text>
+  </g>
+  <g>
+    <rect x="462" y="126" width="132" height="124" rx="12" fill="#111927" stroke="#30363D"/>
+    <circle cx="528" cy="174" r="28" stroke="#3FB950" stroke-width="2"/>
+    <path d="M512 174L523 185L546 161" stroke="#3FB950" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="494" y="234" fill="#C9D1D9" font-family="Consolas, Menlo, monospace" font-size="12">DEPLOY</text>
+  </g>
+  <g>
+    <rect x="658" y="126" width="104" height="124" rx="12" fill="#111927" stroke="#30363D"/>
+    <path d="M682 166H738M682 184H724M682 202H710" stroke="#3FB950" stroke-width="5" stroke-linecap="round"/>
+    <text x="682" y="234" fill="#C9D1D9" font-family="Consolas, Menlo, monospace" font-size="12">LIVE</text>
+  </g>
+  <rect x="70" y="292" width="692" height="64" rx="8" fill="#010409" stroke="#21262D"/>
+  <text x="88" y="316" fill="#7EE787" font-family="Consolas, Menlo, monospace" font-size="12">➜ ./deploy.sh --project api --version 1.0.29</text>
+  <text x="88" y="340" fill="#8B949E" font-family="Consolas, Menlo, monospace" font-size="11">build ✓　health check ✓　rollback ready ✓</text>
+</svg>

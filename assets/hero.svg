@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <title>BeginnerA 个人主页主视觉</title>
+  <desc>深蓝技术网络背景，标题为 Ideas into working systems，表达从创意到可运行系统。</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1120" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101722"/>
+      <stop offset="0.55" stop-color="#0B1320"/>
+      <stop offset="1" stop-color="#0D1C2B"/>
+    </linearGradient>
+    <linearGradient id="line" x1="760" y1="80" x2="1120" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#3FB950"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#58A6FF" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1080" cy="60" r="190" stroke="#58A6FF" stroke-opacity="0.10"/>
+  <circle cx="1080" cy="60" r="142" stroke="#58A6FF" stroke-opacity="0.08"/>
+  <circle cx="1080" cy="60" r="94" stroke="#58A6FF" stroke-opacity="0.06"/>
+  <text x="64" y="70" fill="#79C0FF" font-family="Consolas, Menlo, monospace" font-size="16" letter-spacing="4">FULL-STACK · CREATIVE ENGINEERING</text>
+  <text x="60" y="154" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-3">Ideas into</text>
+  <text x="60" y="226" fill="#E6EDF3" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-3">working systems.</text>
+  <text x="64" y="282" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="20">从界面到基础设施，把复杂需求变成清晰、可靠、可维护的产品。</text>
+  <path d="M770 264L850 150L930 204L1050 82M770 264L890 296L1020 244L1130 136M850 150L890 296M930 204L1020 244" stroke="url(#line)" stroke-width="2" stroke-opacity="0.65"/>
+  <circle cx="770" cy="264" r="9" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+  <circle cx="850" cy="150" r="12" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+  <circle cx="930" cy="204" r="10" fill="#0D1117" stroke="#3FB950" stroke-width="2"/>
+  <circle cx="1050" cy="82" r="14" fill="#0D1117" stroke="#3FB950" stroke-width="2"/>
+  <circle cx="890" cy="296" r="8" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+  <circle cx="1020" cy="244" r="11" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+  <circle cx="1130" cy="136" r="8" fill="#0D1117" stroke="#3FB950" stroke-width="2"/>
+  <text x="64" y="330" fill="#58A6FF" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2">VISUAL TOOLS / CONNECTED SYSTEMS / RELIABLE DELIVERY</text>
+</svg>
